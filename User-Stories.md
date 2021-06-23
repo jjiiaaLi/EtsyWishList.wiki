@@ -21,5 +21,5 @@
 ### Purchase
 * As a logged in user
   * I am able to view the wish lists of my friends
-  * I am able to select items from those wish lists and enter them into my shopping cart
+  * I am able to click a link in the friend's wishlist to go to the Etsy product page and purchase the item, then check the purchased box on that item
 
