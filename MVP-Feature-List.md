@@ -19,10 +19,7 @@
 
 * Users will be able make wish lists and title them according to the occasion
 * Users will be able to edit their wish lists or delete the lists
-
-## 4. Shopping Cart
-
-* Users will be able to view someone else's wish list and add products into their shopping carts
+* Users will be able to view their friend's wishlist
 
 ## 5. Search 
 
